@@ -1,0 +1,14 @@
+{
+  "name": "discord-stream-bot",
+  "version": "1.0.0",
+  "description": "Discord бот для оповещений о стримах",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.4.5"
+  }
+}
